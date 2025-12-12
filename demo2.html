@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loginpage</title>
+
+    <script>
+        function checkPassword(form){
+
+         
+        username = form.Username.value;
+        password1 = form.password1.value;
+        password2 = form.password2.value;
+        // if value not enterd....
+
+        if(username == '')
+            {
+                alert("Please enter valid Username! ");
+                return false;
+            }
+            
+         else if (password1== '')
+       {
+        alert("Please enter password");
+        return false;
+       }
+       else if (password2 =='')
+       {
+        alert("please enter confirmed password");
+        return false;
+       }
+
+    else if (paswword1 != password2)
+
+{
+    alert("\n password did match, please try again..");
+}       
+else {
+    alert ("password MAtchs  : Welcome!!!")
+}
+}
+    </script>
+    <style>
+        table,th,td
+        {
+            border:8px solid rgb(0, 0, 0)
+        }
+        table
+        {
+            border-collapse:collapse;
+            width:50%;
+        }
+        td
+        {
+            height: 80px;
+        }
+        tr
+        {
+            background-color: rgb(207, 221, 220);
+            color: black;
+        }
+        th
+        {
+            background-color: rgb(160, 128, 22);
+            color: black;
+        }
+        
+        .team1
+        {
+            font-size:40px;
+            color: green;
+            font-weight: bold;
+            text-align: center;
+        }
+        .team2
+        {
+            font-size:50px;
+            color: rgb(13, 134, 108);
+            font-weight: italic;
+            text-align: center;
+        }
+        .players1
+        {
+            font-size: 20px;
+            color:rgb(22, 53, 192);
+            font-weight:bolder;
+            margin-bottom:20px;
+            text-align: center;
+        }
+        .players2
+        {
+            font-size: 20px;
+            color: plum;
+            font-weight: bold;
+            margin-bottom:20px;
+            text-align: center;
+        }
+        
+        .newtip
+        {
+            font-size: 20px;
+            color: black;
+            font-weight: bold;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+<body>
+    <div class = "team1">login Page </div>
+    <div class = "players1"> Enter the correct details!! 
+    <form onSubmit = "return checkPassword(this)" action = "toyimages.html">
+       <table border = 1 align = "center">
+            <tr>
+                <td> Username: </td>
+                <td><input type = "text" name = Username size = 25></td>
+            </tr>
+            <tr>
+                <td>Password: </td>
+                <td><input type = "password" name = password1 size = 25></td>
+            </tr> 
+            <tr>
+                <td> Confirm Password: </td>
+                <td><input type = "password" name = password2 size = 25></td>
+            </tr>
+            <tr>
+                <td colspan="2" align = "center">
+                <input type = "submit" value = "Submit">
+                <button type="button">forgot passsword!</button> 
+
+            </td>
+            </tr>
+        </table>
+
+        
+    </form>
+    </div>
+<br>
+        <div class = "newtip">IMPORTANT TIP:</div>
+        <div class = "team2">Always Remeber Team Work Is Great</div>
+        <div class = "players2">A good player never stops...</div>
+        <div class = "players3">Hello from Aptech</div>
+
+</body>
+</html>
